@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { id: 'about', label: 'About' },
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },
+  { id: 'achievements', label: 'Achievements' },
   { id: 'notes', label: 'Notes' },
   { id: 'skills', label: 'Skills' },
   { id: 'contact', label: 'Contact' },
@@ -18,6 +19,7 @@ const MOBILE_NAV_LINKS = [
   { id: 'about', label: 'About', icon: User },
   { id: 'experience', label: 'Timeline', icon: Briefcase },
   { id: 'projects', label: 'Projects', icon: Folder },
+  { id: 'achievements', label: 'Achievements', icon: Sparkles },
   { id: 'skills', label: 'Skills', icon: Sparkles },
   { id: 'contact', label: 'Contact', icon: Mail },
 ];

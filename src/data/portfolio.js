@@ -29,7 +29,7 @@ export const PERSONAL = {
   },
   headline: 'I build production-grade full-stack systems and native iOS applications.',
   shortBio:
-    'Full-Stack and Native iOS software engineer building scalable web platforms, privacy-focused Apple applications, real-time systems, and AI developer tools—from interfaces and APIs to databases, system integrations, testing, and deployment.',
+    'Computer Engineering student at K.J. Somaiya (Class of 2027) building native iOS apps and full-stack web systems with Swift/SwiftUI, React/TypeScript, Node.js, and PostgreSQL. Focused on data integrity, real-time pipelines, and test-backed delivery; seeking software engineering internship and new-grad roles.',
   roles: ['Full-Stack & Native iOS Software Engineer', 'Full-Stack Developer', 'iOS Developer'],
   email: 'kanishk.gandecha09@gmail.com',
   phone: '+91 95615 00052',
@@ -41,8 +41,8 @@ export const PERSONAL = {
   university: 'K.J. Somaiya COE',
   universityFull: 'K.J. Somaiya College of Engineering',
   degree: 'B.Tech Computer Engineering',
-  year: '2023 – Present',
-  status: 'Available for Internships',
+  year: 'July 2023 – Present',
+  status: 'Open to SWE Roles',
   availableFrom: 'Immediately',
   latestProject: 'Kue 2.0',
   // Primary capability labels — consistent across Hero, About, and metadata.
@@ -314,7 +314,7 @@ export const PROJECTS = [
     tagCategory: ['fullstack', 'ai'],
     github: 'https://github.com/kanishkgandecha/developer_platform',
     demo: null,
-    description: 'An end-to-end code intelligence platform that ingests GitHub repositories, performs deterministic static analysis, enables semantic code search, and runs seven specialized AI agents to produce evidence-backed architectural, security, performance, quality, and dependency insights.',
+    description: 'A Docker-deployed code intelligence platform that ingests GitHub repositories, maps cross-file dependency graphs with AST-based static analysis, and answers code queries through hybrid pgvector and lexical search.',
     problem: 'Understanding complex GitHub repositories requires combining deterministic static analysis with deep semantic context and specialized AI inspection without raw code execution risks.',
     solution: 'Developer Platform securely ingests repos in isolated workspaces, parses TypeScript/JS ASTs and polyglot code, builds HNSW pgvector indices, and orchestrates seven specialized AI agents over BullMQ async queues.',
     architecture: [
@@ -329,9 +329,9 @@ export const PROJECTS = [
       'GitHub OAuth authentication & secure workspace repository ingestion',
       'AST parsing using TypeScript compiler API and polyglot heuristics',
       'PostgreSQL + pgvector HNSW index with OpenAI embeddings for hybrid search',
-      'Seven specialized AI agents (Architecture, Quality, Security, Performance, Risk, Docs, Summary)',
-      'BullMQ + Redis asynchronous job queues with stale-job recovery',
-      'Ownership IDOR protections, encrypted tokens, and prompt-injection guardrails'
+      'Seven specialized AI agents (Architecture, Quality, Security, Performance, Risk, Docs, Summary) analyzing repositories in parallel',
+      'BullMQ + Redis asynchronous job queues with retry recovery',
+      'GitHub OAuth, encrypted token storage, per-repository ownership checks, and automated tests'
     ],
     metrics: [
       { label: 'AI Agents', value: '7' },
@@ -598,18 +598,16 @@ export const EXPERIENCE = [
   {
     id: 'medmarvel',
     role: 'Software Development Intern',
-    company: 'MedMarvel Software Solutions Pvt Ltd',
+    company: 'MedMarvel Software Solutions Pvt. Ltd.',
     companyShort: 'MedMarvel',
     period: 'June 2026 – July 2026',
     type: 'internship',
     current: false, // internship has ended — not current employment
     description: 'Completed internship building frontend components, backend services, and browser-based rendering modules.',
     responsibilities: [
-      'Built responsive frontend features using React.js and TypeScript',
-      'Developed backend microservices and REST APIs using Node.js and Express.js',
-      'Engineered browser-based interactive rendering and 2D/3D visualization workflows using Three.js and Niivue',
-      'Implemented Role-Based Access Control (RBAC) and performance optimization strategies for client interaction',
-      'Used standard Git workflows for version control, code reviews, and team collaboration'
+      'Built responsive React and TypeScript frontend features, Node.js/Express REST APIs, and role-based access controls for an enterprise medical software platform',
+      'Developed browser-based medical visualization and interactive 2D/3D rendering workflows using Three.js and Niivue',
+      'Collaborated on application architecture, performance optimization, reusable UI components, defect resolution, code reviews, and Git-based team workflows'
     ],
     tech: ['React.js', 'TypeScript', 'Node.js', 'Express.js', 'REST APIs', 'RBAC', 'Three.js', 'Niivue', 'Git'],
   },
@@ -623,9 +621,8 @@ export const EXPERIENCE = [
     current: false,
     description: 'Built a billing and invoice management system that digitized manual records and supported multi-vendor transaction workflows.',
     responsibilities: [
-      'Built a billing and invoice management system that digitized manual records for a wholesale agricultural vendor',
-      'Implemented a React/TypeScript frontend and Node.js/Express APIs for multi-vendor transaction workflows',
-      'Designed database schemas and role-based access for business records'
+      'Built a billing and invoice management system that digitized manual records and supported multi-vendor transaction workflows',
+      'Implemented a React/TypeScript frontend, Node.js/Express APIs, role-based access, and database schemas for business records'
     ],
     tech: ['React.js', 'TypeScript', 'Node.js', 'Express.js', 'REST APIs', 'RBAC'],
   },
@@ -637,7 +634,7 @@ export const EDUCATION = [
     degree: 'B.Tech Computer Engineering',
     institution: 'K.J. Somaiya College of Engineering',
     location: 'Mumbai, India',
-    period: '2023 – Present',
+    period: 'July 2023 – Present',
     score: 'CGPA 8.23',
     current: true,
     highlights: [
@@ -986,6 +983,30 @@ export const TECH_CATEGORIES = {
   tools: { label: 'Tools' },
 };
 
+// Resume skill groups keep every item from the downloadable PDF visible.
+export const RESUME_SKILLS = [
+  { label: 'Languages', items: 'Swift, JavaScript, TypeScript, Python, PHP, SQL' },
+  { label: 'Frontend', items: 'SwiftUI, React, Next.js, HTML, CSS, Tailwind CSS' },
+  { label: 'Backend & Data', items: 'Node.js, Express, REST APIs, PostgreSQL, MySQL, MongoDB, Prisma' },
+  { label: 'iOS', items: 'SwiftData, WidgetKit, ActivityKit, App Intents, EventKit, Vision, Speech, XCTest' },
+  { label: '3D & Visualization', items: 'Three.js, Niivue, Unity, Blender, Lens Studio, interactive rendering' },
+  { label: 'Tools & Concepts', items: 'Git, GitHub, Docker, OpenAI APIs, DSA, OOP, DBMS, RBAC, performance optimization' },
+];
+
+export const ACHIEVEMENTS = [
+  {
+    id: 'routepulse',
+    title: 'RoutePulse',
+    project: 'LYB Mumbai Hackathon final round project (Stage 2) — Finalist',
+    tech: ['React', 'Node.js', 'PostgreSQL', 'Docker'],
+    highlights: [
+      'Built a supply-chain control tower with coordinator, customer, and driver logins that flags late deliveries hours early, explains the cause, and suggests a costed recovery for coordinator approval.',
+      'Designed rule-based ETA, delay-risk, delay-attribution, and recovery engines. In simulation on seeded data, customers received a median 4 h 15 m warning before the promised time.',
+      'Deployed three Docker containers (nginx, Express API, PostgreSQL) with server-side role and data-scope checks and an audit log of every decision.',
+    ],
+  },
+];
+
 // ── Command Palette Actions ───────────────────────────────────────────────────
 
 export const PALETTE_ACTIONS = [
@@ -995,6 +1016,7 @@ export const PALETTE_ACTIONS = [
   { id: 'experience', label: 'View Experience', subtitle: 'Internships & education', section: 'experience', icon: 'briefcase' },
   { id: 'about', label: 'About Me', subtitle: 'Background & core focus', section: 'about', icon: 'user' },
   { id: 'skills', label: 'Explore Technologies', subtitle: 'Tech stack & specialties', section: 'skills', icon: 'cpu' },
+  { id: 'achievements', label: 'View Achievements', subtitle: 'LYB Mumbai Hackathon finalist', section: 'achievements', icon: 'award' },
   { id: 'contact', label: 'Contact', subtitle: 'Get in touch directly', section: 'contact', icon: 'mail' },
   { id: 'resume', label: 'Open Resume', subtitle: 'Open /resume.pdf', href: null, icon: 'file-text', action: 'resume' },
   { id: 'github', label: 'Open GitHub', subtitle: 'github.com/kanishkgandecha', href: 'https://github.com/kanishkgandecha', icon: 'github' },

@@ -4,6 +4,7 @@ import Hero from '../components/sections/Hero';
 import About from '../components/sections/About';
 import Experience from '../components/sections/Experience';
 import Projects from '../components/sections/Projects';
+import Achievements from '../components/sections/Achievements';
 import EngineeringNotes from '../components/sections/EngineeringNotes';
 import Skills from '../components/sections/Skills';
 import Contact from '../components/sections/Contact';
@@ -25,6 +26,8 @@ export default function HomePage() {
 
       {/* Workspace Window Projects Showcase */}
       <Projects />
+
+      <Achievements />
 
       {/* Technical Insights & Engineering Notes */}
       <EngineeringNotes />

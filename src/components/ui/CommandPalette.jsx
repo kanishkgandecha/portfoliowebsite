@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Folder, Briefcase, User, Mail, FileText, CornerDownLeft, BookOpen, Cpu, Check, X } from 'lucide-react';
+import { Search, Folder, Briefcase, User, Mail, FileText, CornerDownLeft, BookOpen, Cpu, Award, Check, X } from 'lucide-react';
 import { useDialogA11y } from '../../hooks/useDialogA11y';
 
 const GithubIcon = ({ size = 16 }) => (
@@ -28,6 +28,7 @@ const ICON_MAP = {
   mail: Mail,
   book: BookOpen,
   cpu: Cpu,
+  award: Award,
   'file-text': FileText,
   github: GithubIcon,
   linkedin: LinkedinIcon,

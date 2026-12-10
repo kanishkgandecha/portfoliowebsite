@@ -70,15 +70,15 @@ export default function About() {
               </div>
 
               <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: '0.85rem' }}>
-                I study Computer Engineering at <strong>K.J. Somaiya College of Engineering</strong> in Mumbai (CGPA: <strong>8.23</strong>).
+                I study Computer Engineering at <strong>K.J. Somaiya College of Engineering</strong> in Mumbai (Class of 2027, CGPA: <strong>8.23/10</strong>).
               </p>
 
               <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: '0.85rem' }}>
-                I'm a <strong>Full-Stack &amp; Native iOS Software Engineer</strong> — I build full-stack, real-time platforms with React/Next.js, Node.js, and PostgreSQL, and native apps with Swift and SwiftUI. Most recently: a Formula 1 live-data pipeline and a privacy-focused SwiftData-backed event planner.
+                I build native iOS apps and full-stack web systems with Swift/SwiftUI, React/TypeScript, Node.js, and PostgreSQL. My work includes a Formula 1 live-data pipeline, a privacy-focused event planner, and RoutePulse, my LYB Mumbai Hackathon final round project.
               </p>
 
               <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', lineHeight: 1.7 }}>
-                I focus on data migration safety, reliability, privacy, and automated testing across everything I ship.
+                I focus on data integrity, real-time pipelines, and test-backed delivery. I'm seeking software engineering internship and new-grad roles.
               </p>
 
               {/* Stats Row — verified engineering metrics only */}
