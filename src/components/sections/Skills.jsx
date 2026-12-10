@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Cpu, Sparkles, Check, Code, Database, Terminal, Layers } from 'lucide-react';
-import { TECH_STACK, TECH_CATEGORIES } from '../../data/portfolio';
+import { TECH_STACK, TECH_CATEGORIES, RESUME_SKILLS } from '../../data/portfolio';
 import SectionHeader from '../ui/SectionHeader';
 
 export default function Skills() {
@@ -22,6 +22,25 @@ export default function Skills() {
           title="Technologies & Tools"
           subtitle="Click or hover any skill capsule to see recently used projects and specialties."
         />
+
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+          gap: '0.75rem',
+          marginTop: '1.75rem',
+        }}>
+          {RESUME_SKILLS.map((group) => (
+            <div key={group.label} style={{
+              background: 'var(--bg-surface-solid)',
+              border: '1px solid var(--border)',
+              borderRadius: '12px',
+              padding: '1rem 1.1rem',
+            }}>
+              <h3 style={{ color: 'var(--accent)', fontSize: '0.82rem', marginBottom: '0.4rem' }}>{group.label}</h3>
+              <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', lineHeight: 1.55 }}>{group.items}</p>
+            </div>
+          ))}
+        </div>
 
         {/* Category Filters */}
         <div style={{

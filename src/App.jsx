@@ -15,7 +15,7 @@ import ProjectCaseStudyPage from './pages/ProjectCaseStudyPage';
 // Hooks
 import { useActiveSection } from './hooks/useActiveSection';
 
-const SECTION_IDS = ['home', 'about', 'experience', 'projects', 'notes', 'skills', 'contact'];
+const SECTION_IDS = ['home', 'about', 'experience', 'projects', 'achievements', 'notes', 'skills', 'contact'];
 
 export default function App() {
   const [paletteOpen, setPaletteOpen] = useState(false);
